@@ -335,7 +335,7 @@ status:
   exploring:
     - "Network Layer Architecture & Routing Protocols"
     - "High-Fidelity Neural Image Rendering"
-```
   open_to:
     - "Machine Learning Engineering Internships"
     - "Full Stack MERN Opportunities"
+```
