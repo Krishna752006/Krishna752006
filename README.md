@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg?v=1" alt="Krishna Chaitanya: AI/ML and backend developer. Student at KMIT, Hyderabad." width="100%">
 
-<img src="assets/about-life.svg?v=1" alt="What I build (grounded AI, LLM tooling, ML in production, backends) and what I enjoy (movies, anime, manga, cricket, football)." width="100%">
+<img src="assets/about-life.svg?v=1" alt="Off the clock: movies and anime, manga, cricket and football." width="100%">
 
 <img src="assets/stack.svg?v=1" alt="My stack: PyTorch, TensorFlow, Hugging Face, FastAPI, Node.js, MongoDB, PostgreSQL, Python, Java, C++, JavaScript, TypeScript, Docker, AWS and more." width="100%">
 
