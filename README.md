@@ -10,13 +10,13 @@
 
 </div>
 
-## Projects
+## Things I've built
 
-| Project | What it does | Highlights | Stack | Link |
-| --- | --- | --- | --- | --- |
-| **VeriMedX** (undergraduate research, Jul 2026 to now) | Medical RAG chatbot on Gemma 4 31B with intent-detection guardrails, evidence verification and live Wikipedia retrieval. | 50% fewer unsupported responses; Flesch Reading Ease 56.2 to 67.6; 8-metric evaluation framework. | Gemma 4 31B, RAG, SQLite | n/a |
-| **CodeGenie** (Jan to Jul 2025) | AI coding assistant for VS Code: code explanation, error detection, security scanning, autocompletion and chat. | Local DeepSeek-Coder-1.3B runtime; 30% lower inference latency with KV and prompt caching. | Python, Node.js, Express.js, VS Code API, Ngrok | [GitHub](https://github.com/Krishna752006/CodeGenie-AI) |
-| **IPL Match Outcome Predictor** (Aug to Dec 2024) | Multi-task LSTM that predicts IPL match outcomes, served by a full MERN app. | R2 0.79 to 0.97, RMSE 9.56 runs; MLflow + GitHub Actions pipeline. | Python, TensorFlow, MLflow, MongoDB, React.js | [Live demo](https://kc-ipl-prediction.vercel.app/) |
+| Project | In plain words | Try it |
+| --- | --- | --- |
+| **VeriMedX** | A medical question-answering chatbot that checks its answers against real sources before it replies, and keeps its wording easy to read. My undergraduate research project. | In progress |
+| **CodeGenie** | A coding helper that lives inside VS Code and runs on your own machine, so your code stays with you. | [Source on GitHub](https://github.com/Krishna752006/CodeGenie-AI) |
+| **IPL Match Predictor** | A web app that looks at past IPL matches and predicts who is likely to win the next one. | [Open the live app](https://kc-ipl-prediction.vercel.app/) |
 
 <div align="center">
 
